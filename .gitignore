@@ -1,0 +1,6 @@
+dist/
+# Third-party binaries of the original plugin
+*.zip
+# Local list of strings the release scan must reject
+private.txt
+*.dll
